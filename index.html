@@ -2,25 +2,631 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>shiromiburi</title>
-  <style>
-    body {
-      font-family: sans-serif;
-      display: grid;
-      place-items: center;
-      min-height: 100vh;
-      margin: 0;
-      background: #f5f5f5;
-      color: #333;
-    }
-    h1 { font-size: 2rem; }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>白海ぶり公式サイト</title>
+  <meta name="description" content="キャラクターIP「白海ぶり」の一次情報を取り扱う公式サイトです。ゲームで遊ぶ・3Dアバターを使う・二次創作を楽しむ入口をご案内します。">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=M+PLUS+Rounded+1c:wght@700&family=Outfit:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/_assets/index.CgXyTorM.css">
 </head>
 <body>
-  <div>
-    <h1>Hello, shiromiburi!</h1>
-    <p>GitHub Pagesのテストページです。</p>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="site-logo" aria-label="白海（しろみ）ぶり公式サイト トップへ">
+        <img src="/images/chibi-icon.webp" alt="" width="34" height="34" style="border-radius:999px;object-fit:cover;border:1.5px solid var(--pink);">
+        <span class="site-logo-text"><ruby>白海<rt>しろみ</rt></ruby>ぶり</span>
+      </a>
+      <nav class="header-nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="/works" class="nav-link">Works</a></li>
+          <li><a href="/characters/buri" class="nav-link">Character</a></li>
+          <li><a href="/gallery" class="nav-link">Gallery</a></li>
+          <li><a href="/guidelines" class="nav-link">Guidelines</a></li>
+          <li><a href="/news" class="nav-link">News</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <ul class="sns-list" aria-label="公式SNSリンク">
+          <li>
+            <a href="https://x.com/example" target="_blank" rel="noopener noreferrer" class="sns-link" aria-label="X (Twitter)（新しいタブで開く）">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span class="sr-only">外部リンク</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://youtube.com/@example" target="_blank" rel="noopener noreferrer" class="sns-link" aria-label="YouTube（新しいタブで開く）">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.58 7.19a2.75 2.75 0 0 0-1.94-1.94C17.93 4.75 12 4.75 12 4.75s-5.93 0-7.64.5a2.75 2.75 0 0 0-1.94 1.94A28.7 28.7 0 0 0 2 12a28.7 28.7 0 0 0 .42 4.81 2.75 2.75 0 0 0 1.94 1.94c1.71.5 7.64.5 7.64.5s5.93 0 7.64-.5a2.75 2.75 0 0 0 1.94-1.94A28.7 28.7 0 0 0 22 12a28.7 28.7 0 0 0-.42-4.81zM10 15.25V8.75L15.75 12 10 15.25z"/></svg>
+              <span class="sr-only">外部リンク</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://booth.pm/" target="_blank" rel="noopener noreferrer" class="sns-link" aria-label="BOOTH（新しいタブで開く）">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M4 9v11h16V9"/><path d="M9 20v-6h6v6"/></svg>
+              <span class="sr-only">外部リンク</span>
+            </a>
+          </li>
+        </ul>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="メニューを開く">
+          <span class="icon-open"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></span>
+          <span class="icon-close"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <div id="mobile-menu" class="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="/works" class="mobile-nav-link">Works</a></li>
+          <li><a href="/characters/buri" class="mobile-nav-link">Character</a></li>
+          <li><a href="/gallery" class="mobile-nav-link">Gallery</a></li>
+          <li><a href="/guidelines" class="mobile-nav-link">Guidelines</a></li>
+          <li><a href="/news" class="mobile-nav-link">News</a></li>
+        </ul>
+        <ul class="mobile-sns-list">
+          <li><a href="https://x.com/example" target="_blank" rel="noopener noreferrer" class="mobile-sns-link"><span>X (Twitter)</span></a></li>
+          <li><a href="https://youtube.com/@example" target="_blank" rel="noopener noreferrer" class="mobile-sns-link"><span>YouTube</span></a></li>
+          <li><a href="https://booth.pm/" target="_blank" rel="noopener noreferrer" class="mobile-sns-link"><span>BOOTH</span></a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 1. ファーストビュー：何者で、ここに来た人に何をしてほしいかを明確に提示 -->
+    <section class="hero-buri" id="hero-section">
+      <div class="hero-blob" aria-hidden="true"></div>
+      <div class="hero-blob-sub" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="hero-speech-bubble hero-enter hero-enter-1">
+            <span>「ゲームで遊んだり、3Dで動かしたり、好きに描いてくれたら嬉しいです！」</span>
+          </div>
+          <h1 class="hero-title hero-enter hero-enter-2">
+            遊べて、作れて、推せる<br>
+            猫耳クリエイター <span class="hero-title-accent"><ruby>白海<rt>しろみ</rt></ruby>ぶり</span>
+          </h1>
+          <p class="hero-lead hero-enter hero-enter-3">
+            ※「しらうみ」ではなく<strong>「しろみ ぶり」</strong>（白身魚のブリが由来！）です。<br>
+            まずはブラウザゲーム「ぶりvs」や3Dアバターで遊んでみてください。気に入ったら設定資料を使って二次創作も大歓迎！
+          </p>
+          <div class="hero-actions hero-enter hero-enter-4">
+            <a href="#play-works" class="btn btn-primary">🎮 ゲーム・3Dで今すぐ遊ぶ</a>
+            <a href="#create-guide" class="btn btn-secondary">🎨 二次創作・設定資料を見る</a>
+          </div>
+        </div>
+        <div class="hero-visual hero-enter hero-enter-2">
+          <div class="hero-stage-floating" id="hero-parallax">
+            <div class="hero-aura" aria-hidden="true"></div>
+            <div class="hero-ring" aria-hidden="true"></div>
+            <span class="hero-sticker hero-sticker--top" data-depth="18">びびり×理系の備蓄タイプ</span>
+            <img src="/images/buri-hero.webp" alt="白海ぶり ピンクのオーバーサイズフーディ姿の立ち絵" class="hero-cutout-img" data-depth="10" decoding="async">
+            <span class="hero-sticker hero-sticker--tail" data-depth="22">しっぽの先だけ黄色（Yellowtail）</span>
+            <img src="/images/chibi-peek.webp" alt="" class="hero-chibi-peek" data-depth="26" aria-hidden="true">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 目的別クイック導線：このサイトに来た人にやってほしい3つのこと -->
+    <div class="container">
+      <nav class="action-hub" aria-label="目的別メニュー">
+        <a href="#play-works" class="action-card">
+          <div class="action-card-icon action-card-icon--play" aria-hidden="true">🎮</div>
+          <div class="action-card-body">
+            <span class="action-card-eyebrow">STEP 01 / PLAY</span>
+            <span class="action-card-title">ゲーム・3Dで遊ぶ</span>
+            <span class="action-card-sub">ぶりvs / VRChatアバター配布</span>
+          </div>
+          <span class="action-card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#create-guide" class="action-card">
+          <div class="action-card-icon action-card-icon--create" aria-hidden="true">🎨</div>
+          <div class="action-card-body">
+            <span class="action-card-eyebrow">STEP 02 / CREATE</span>
+            <span class="action-card-title">描く・二次創作する</span>
+            <span class="action-card-sub">設定資料あり / AI利用条件付きOK</span>
+          </div>
+          <span class="action-card-arrow" aria-hidden="true">→</span>
+        </a>
+        <a href="#follow-sns" class="action-card">
+          <div class="action-card-icon action-card-icon--follow" aria-hidden="true">🔔</div>
+          <div class="action-card-body">
+            <span class="action-card-eyebrow">STEP 03 / FOLLOW</span>
+            <span class="action-card-title">SNSで追う・推す</span>
+            <span class="action-card-sub">X・YouTube・BOOTH更新通知</span>
+          </div>
+          <span class="action-card-arrow" aria-hidden="true">→</span>
+        </a>
+      </nav>
+    </div>
+
+    <!-- 2. 最優先体験：まずはゲームや3Dアバターに触れてもらう -->
+    <section class="section" id="play-works">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">STEP 01 / PLAY &amp; USE</span>
+            <h2 class="section-title">まずは「ぶり」と遊んでみる</h2>
+          </div>
+          <a href="/works" class="section-more">すべての作品・配布物へ</a>
+        </div>
+        <div class="works-grid reveal-stagger">
+          <article class="card work-card reveal">
+            <div class="work-thumb-wrap">
+              <img src="/images/work-burivs.webp" alt="白海ぶりのブラウザゲーム「ぶりvs」の画面イメージ" class="work-thumb" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">ブラウザゲーム「ぶりvs」</h3>
+                <span class="badge badge-pink">今すぐ遊べる</span>
+              </div>
+              <p class="work-desc">インストール不要。ブラウザを開いてそのまま遊べる白海ぶりのミニゲームです。</p>
+              <div class="work-action">
+                <span class="btn btn-primary work-btn">ゲームをプレイする →</span>
+              </div>
+            </div>
+            <a href="https://example.com/burivs" target="_blank" rel="noopener noreferrer" class="work-overlay-link" aria-label="ぶりvsをプレイする（外部サイトを新しいタブで開く）"></a>
+          </article>
+          <article class="card work-card reveal">
+            <div class="work-thumb-wrap">
+              <img src="/images/work-booth.webp" alt="白海ぶり宇宙服アバター配布用のサムネイル" class="work-thumb" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">宇宙服3Dアバター配布</h3>
+                <span class="badge badge-pink">BOOTH配布中</span>
+              </div>
+              <p class="work-desc">VRChat等で白海ぶりの姿になって遊べる、宇宙服衣装の3Dアバターを配布しています。</p>
+              <div class="work-action">
+                <span class="btn btn-secondary work-btn">BOOTHで入手する →</span>
+              </div>
+            </div>
+            <a href="https://booth.pm/" target="_blank" rel="noopener noreferrer" class="work-overlay-link" aria-label="宇宙服アバター配布ページを開く（外部サイト）"></a>
+          </article>
+          <article class="card work-card reveal">
+            <div class="work-thumb-wrap">
+              <img src="/images/work-vrm.webp" alt="白海ぶりVRMビューワーの表示イメージ" class="work-thumb" loading="lazy" decoding="async">
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">VRM 3Dビューワー</h3>
+                <span class="badge">制作中</span>
+              </div>
+              <p class="work-desc">3Dモデルをぐるぐる回して細部を確認できるブラウザビューワー。ファンアートの参考にも。</p>
+              <div class="work-action">
+                <span class="btn btn-secondary work-btn">プレビューを見る →</span>
+              </div>
+            </div>
+            <a href="https://example.com/vrm-viewer" target="_blank" rel="noopener noreferrer" class="work-overlay-link" aria-label="VRMビューワーを開く（外部サイト）"></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>SHIROMI BURI</span><span class="marquee-dot"></span>
+          <span>155CM</span><span class="marquee-dot"></span>
+          <span>YELLOWTAIL</span><span class="marquee-dot"></span>
+          <span>PLAY &amp; CREATE</span><span class="marquee-dot"></span>
+          <span>FANART WELCOME</span><span class="marquee-dot"></span>
+          <span>ICED TEA &amp; SASHIMI</span><span class="marquee-dot"></span>
+        </div>
+        <div class="marquee-content">
+          <span>SHIROMI BURI</span><span class="marquee-dot"></span>
+          <span>155CM</span><span class="marquee-dot"></span>
+          <span>YELLOWTAIL</span><span class="marquee-dot"></span>
+          <span>PLAY &amp; CREATE</span><span class="marquee-dot"></span>
+          <span>FANART WELCOME</span><span class="marquee-dot"></span>
+          <span>ICED TEA &amp; SASHIMI</span><span class="marquee-dot"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. キャラクターを知る：どんな子？ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">ABOUT SHIROMI BURI</span>
+            <h2 class="section-title">白海ぶりってどんな子？</h2>
+          </div>
+          <a href="/characters/buri" class="section-more">詳細プロフィールへ</a>
+        </div>
+
+        <div class="voice-widget reveal" id="voice-widget">
+          <div class="voice-chibi-box">
+            <img src="/images/chibi-happy.webp" alt="白海ぶりのちびキャラ" class="voice-chibi-img" id="voice-chibi-img">
+          </div>
+          <div class="voice-body">
+            <span class="voice-label">BURI'S VOICE MEMO</span>
+            <p class="voice-text" id="voice-text">「こんにちは、白海ぶりです。今日は何をしますか？」</p>
+          </div>
+          <button type="button" class="voice-trigger" id="voice-btn">別のひとことを聞く ↻</button>
+        </div>
+
+        <div class="buri-traits-grid reveal-stagger">
+          <article class="trait-card reveal">
+            <div class="trait-head">
+              <span class="trait-num">MEMO 01</span>
+              <img src="/images/chibi-panic.webp" alt="" class="trait-chibi" aria-hidden="true">
+            </div>
+            <h3 class="trait-title">びびり×理系の備蓄タイプ</h3>
+            <p class="trait-desc">
+              ちょっとした物音にもびっくりしがち。だからこそ非常食や機材、データのバックアップは理系らしくきっちり備えておきます。
+            </p>
+          </article>
+          <article class="trait-card reveal">
+            <div class="trait-head">
+              <span class="trait-num">MEMO 02</span>
+              <img src="/images/chibi-happy.webp" alt="" class="trait-chibi" aria-hidden="true">
+            </div>
+            <h3 class="trait-title">ゲームとおさしみとアイスティー</h3>
+            <p class="trait-desc">
+              休日はお気に入りのオーバーサイズフーディでゲーム三昧。お供は冷たいアイスティーと、美味しいおさしみがあれば最高。
+            </p>
+          </article>
+          <article class="trait-card reveal">
+            <div class="trait-head">
+              <span class="trait-num">MEMO 03</span>
+              <img src="/images/chibi-icon.webp" alt="" class="trait-chibi" style="border-radius:16px;" aria-hidden="true">
+            </div>
+            <h3 class="trait-title">由来は「白身魚のブリ」＆「イエローテイル」</h3>
+            <p class="trait-desc">
+              「白海（しろみ）ぶり」という名前は、<strong>白身魚のブリ</strong>から。ふさふさのしっぽの先だけ黄色なのは、ブリの英語名「Yellowtail」が由来です。
+            </p>
+            <span class="tail-swatch-pill">しっぽカラー：ラベンダー → 先端イエロー</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 描く・作る人のための導線：設定資料＋衣装＋二次創作ガイドライン -->
+    <section class="section" id="create-guide">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">STEP 02 / CREATE &amp; FANART</span>
+            <h2 class="section-title">描きたい・作りたい人へ（設定＆衣装）</h2>
+          </div>
+          <a href="/gallery" class="section-more">すべての資料を見る</a>
+        </div>
+
+        <div class="costume-showcase reveal" id="costume-showcase">
+          <div class="costume-preview">
+            <img src="/images/gallery-02.webp" alt="標準衣装（ピンクフーディ）" class="costume-preview-img" id="costume-img">
+          </div>
+          <div class="costume-controls">
+            <span class="section-kicker">COSTUME REFERENCE</span>
+            <div class="costume-tabs" role="tablist" aria-label="衣装バリエーション">
+              <button type="button" class="costume-tab is-active" data-img="/images/gallery-02.webp" data-title="01. 標準衣装（ピンクフーディ）" data-desc="普段着のオーバーサイズピンクフーディ＋黒ショートパンツ＋黒ニーハイ。ファンアートの定番スタイルです。">ピンクフーディ</button>
+              <button type="button" class="costume-tab" data-img="/images/gallery-03.webp" data-title="02. オフィスカジュアル" data-desc="眼鏡＆タイトスカートの仕事モード。理系らしく資料や備品のチェックもきっちりこなします。">オフィス</button>
+              <button type="button" class="costume-tab" data-img="/images/gallery-04.webp" data-title="03. 地雷系（Jirai-Kei）" data-desc="黒×ピンクのリボンやフリルをあしらった休日のお出かけスタイル。">地雷系</button>
+              <button type="button" class="costume-tab" data-img="/images/gallery-05.webp" data-title="04. 水色サイバーテック" data-desc="スポーティで近未来感のある水色ジャージ×テックウェア衣装。">サイバー</button>
+            </div>
+            <h3 class="costume-detail-title" id="costume-title">01. 標準衣装（ピンクフーディ）</h3>
+            <p class="costume-detail-desc" id="costume-desc">普段着のオーバーサイズピンクフーディ＋黒ショートパンツ＋黒ニーハイ。ファンアートの定番スタイルです。</p>
+            <div>
+              <a href="/characters/buri" class="btn btn-secondary">三面図・詳細設定を見る</a>
+            </div>
+          </div>
+        </div>
+
+        <ul class="gallery-grid gallery-grid--home" id="gallery-list">
+          <li class="gallery-item reveal">
+            <figure class="gallery-figure">
+              <div class="gallery-thumb-wrap">
+                <img src="/images/gallery-01.webp" alt="白海ぶりのキャラクター設定資料全体図" class="gallery-thumb" loading="lazy" decoding="async">
+                <div class="gallery-hover-credit" aria-hidden="true"><span>クリックで拡大</span></div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-title">キャラクター設定シート（三面図）</span>
+                <span class="gallery-author">作画・3D制作の参考にどうぞ</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item reveal">
+            <figure class="gallery-figure">
+              <div class="gallery-thumb-wrap">
+                <img src="/images/gallery-06.webp" alt="白海ぶり 笑顔と眼鏡の表情差分" class="gallery-thumb" loading="lazy" decoding="async">
+                <div class="gallery-hover-credit" aria-hidden="true"><span>クリックで拡大</span></div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-title">表情差分：笑顔・仕事モード</span>
+                <span class="gallery-author">作：白海ぶり運営</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item reveal">
+            <figure class="gallery-figure">
+              <div class="gallery-thumb-wrap">
+                <img src="/images/gallery-07.webp" alt="白海ぶり 眠気とむくれ顔の表情差分" class="gallery-thumb" loading="lazy" decoding="async">
+                <div class="gallery-hover-credit" aria-hidden="true"><span>クリックで拡大</span></div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-title">表情差分：眠気・むくれ顔</span>
+                <span class="gallery-author">作：白海ぶり運営</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="gallery-item reveal">
+            <figure class="gallery-figure">
+              <div class="gallery-thumb-wrap">
+                <img src="/images/gallery-08.webp" alt="白海ぶりのファンアート作品サンプル" class="gallery-thumb" loading="lazy" decoding="async">
+                <div class="gallery-hover-credit" aria-hidden="true"><span>クリックで拡大</span></div>
+              </div>
+              <figcaption class="gallery-caption">
+                <span class="gallery-title">白海ぶり ファンアート（サンプル）</span>
+                <span class="gallery-author">作：サンプル作者（許諾済み表記例）</span>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="welcome-band reveal">
+          <div class="welcome-content">
+            <h2>二次創作・生成AI利用ガイドライン</h2>
+            <p class="welcome-text">
+              白海ぶりの二次創作（イラスト・動画・3D・同人誌など）は個人・同人を問わず歓迎しています！<br>
+              配布時に「非公式ファンメイド作品」と明記すれば、生成AIを用いた創作も許可しています。<br>
+              制作・投稿の前にルールをさっと確認して、ぜひ自由に創作してください。
+            </p>
+          </div>
+          <div class="welcome-action">
+            <a href="/guidelines" class="btn btn-pink">早見版ガイドラインを読む →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SNSフォロー＆最新のお知らせ -->
+    <section class="section" id="follow-sns">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-kicker">STEP 03 / FOLLOW &amp; NEWS</span>
+            <h2 class="section-title">最新情報を追う・フォローする</h2>
+          </div>
+          <a href="/news" class="section-more">すべてのお知らせ</a>
+        </div>
+
+        <ul class="news-list reveal">
+          <li class="news-item">
+            <a href="/about" class="news-row">
+              <time datetime="2026-11-20" class="news-date">2026.11.20</time>
+              <span class="badge badge-lavender">お知らせ</span>
+              <span class="news-title">白海ぶり公式サイトを公開しました</span>
+            </a>
+          </li>
+          <li class="news-item">
+            <a href="/guidelines" class="news-row">
+              <time datetime="2026-11-15" class="news-date">2026.11.15</time>
+              <span class="badge badge-pink">ガイドライン</span>
+              <span class="news-title">二次創作ガイドライン（早見版・詳細版仮ドラフト）を掲載しました</span>
+            </a>
+          </li>
+          <li class="news-item">
+            <a href="/works" class="news-row">
+              <time datetime="2026-11-10" class="news-date">2026.11.10</time>
+              <span class="badge badge-yellow">作品</span>
+              <span class="news-title">ブラウザゲーム「ぶりvs」の情報を掲載しました</span>
+            </a>
+          </li>
+        </ul>
+
+        <div class="follow-grid reveal">
+          <a href="https://x.com/example" target="_blank" rel="noopener noreferrer" class="follow-card">
+            <div class="follow-card-meta">
+              <span class="follow-card-name">X (Twitter) をフォロー</span>
+              <span class="follow-card-desc">日々のつぶやき・進捗・ファンアート巡回</span>
+            </div>
+            <span class="badge badge-lavender">開く →</span>
+          </a>
+          <a href="https://youtube.com/@example" target="_blank" rel="noopener noreferrer" class="follow-card">
+            <div class="follow-card-meta">
+              <span class="follow-card-name">YouTube チャンネル登録</span>
+              <span class="follow-card-desc">ゲーム実況・制作動画・ショート動画</span>
+            </div>
+            <span class="badge badge-pink">開く →</span>
+          </a>
+          <a href="https://booth.pm/" target="_blank" rel="noopener noreferrer" class="follow-card">
+            <div class="follow-card-meta">
+              <span class="follow-card-name">BOOTH ショップを見る</span>
+              <span class="follow-card-desc">3Dアバター・配布データのダウンロード</span>
+            </div>
+            <span class="badge badge-yellow">開く →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section">
+    <div class="footer-surface">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <a href="/" class="footer-logo">
+            <img src="/images/chibi-icon.webp" alt="" width="32" height="32" style="border-radius:999px;object-fit:cover;border:1.5px solid var(--pink);">
+            <span>白海ぶり公式サイト</span>
+          </a>
+          <p class="footer-statement">本サイトは白海ぶりの公式サイトです。</p>
+        </div>
+        <nav class="footer-nav" aria-label="フッターナビゲーション">
+          <ul class="footer-links">
+            <li><a href="/" class="footer-link">トップ</a></li>
+            <li><a href="/works" class="footer-link">作品・リンク</a></li>
+            <li><a href="/characters/buri" class="footer-link">キャラクター</a></li>
+            <li><a href="/gallery" class="footer-link">ギャラリー</a></li>
+            <li><a href="/guidelines" class="footer-link">ガイドライン（早見版）</a></li>
+            <li><a href="/guidelines/detail" class="footer-link">ガイドライン（詳細版）</a></li>
+            <li><a href="/news" class="footer-link">お知らせ</a></li>
+            <li><a href="/about" class="footer-link">このサイトについて</a></li>
+          </ul>
+        </nav>
+        <div class="footer-bottom">
+          <p class="footer-copy">© 白海ぶり制作委員会</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="閉じる">×</button>
+      <img src="" alt="" class="lightbox-img" id="lightbox-img">
+      <div class="lightbox-caption">
+        <span id="lightbox-title"></span>
+      </div>
+    </div>
   </div>
+
+  <script type="module">
+    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    // 1. Scroll Reveal
+    const reveals = document.querySelectorAll(".reveal");
+    if (prefersReduced || !("IntersectionObserver" in window)) {
+      reveals.forEach(el => el.classList.add("is-visible"));
+    } else {
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      reveals.forEach(el => obs.observe(el));
+    }
+
+    // 2. Scroll Progress Bar
+    const progressEl = document.getElementById("scroll-progress");
+    window.addEventListener("scroll", () => {
+      if (!progressEl) return;
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docH > 0 ? (window.scrollY / docH) * 100 : 0;
+      progressEl.style.width = `${pct}%`;
+    }, { passive: true });
+
+    // 3. Mobile Menu
+    const toggle = document.querySelector(".menu-toggle");
+    const mobileMenu = document.getElementById("mobile-menu");
+    if (toggle && mobileMenu) {
+      toggle.addEventListener("click", () => {
+        const expanded = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!expanded));
+        toggle.setAttribute("aria-label", expanded ? "メニューを開く" : "メニューを閉じる");
+        mobileMenu.hidden = expanded;
+      });
+    }
+
+    // 4. Hero Mouse Parallax
+    const heroSection = document.getElementById("hero-section");
+    const parallaxStage = document.getElementById("hero-parallax");
+    if (heroSection && parallaxStage && !prefersReduced) {
+      const layers = parallaxStage.querySelectorAll("[data-depth]");
+      heroSection.addEventListener("mousemove", e => {
+        const rect = heroSection.getBoundingClientRect();
+        const nx = (e.clientX - rect.left) / rect.width - 0.5;
+        const ny = (e.clientY - rect.top) / rect.height - 0.5;
+        layers.forEach(el => {
+          const depth = Number(el.dataset.depth || 10);
+          el.style.transform = `translate3d(${nx * depth}px, ${ny * depth}px, 0)`;
+        });
+      });
+      heroSection.addEventListener("mouseleave", () => {
+        layers.forEach(el => { el.style.transform = ""; });
+      });
+    }
+
+    // 5. Interactive Voice & Chibi Switcher
+    const voices = [
+      { text: "「こんにちは、白海ぶりです。今日は何をしますか？」", img: "/images/chibi-happy.webp" },
+      { text: "「ひゃっ！？ びっくりした……あ、非常食とデータのバックアップは完璧です！」", img: "/images/chibi-panic.webp" },
+      { text: "「じーっ……ゲームの新作、もうチェックしました？」", img: "/images/chibi-peek.webp" },
+      { text: "「おさしみと冷たいアイスティーがあれば、今日も理系パワーで乗り切れます。」", img: "/images/chibi-icon.webp" }
+    ];
+    let voiceIdx = 0;
+    const voiceBtn = document.getElementById("voice-btn");
+    const voiceText = document.getElementById("voice-text");
+    const voiceImg = document.getElementById("voice-chibi-img");
+    if (voiceBtn && voiceText && voiceImg) {
+      voiceBtn.addEventListener("click", () => {
+        voiceIdx = (voiceIdx + 1) % voices.length;
+        const item = voices[voiceIdx];
+        voiceText.style.opacity = "0";
+        voiceImg.classList.add("is-pop");
+        setTimeout(() => {
+          voiceText.textContent = item.text;
+          voiceImg.src = item.img;
+          voiceText.style.opacity = "1";
+          voiceImg.classList.remove("is-pop");
+        }, 160);
+      });
+    }
+
+    // 6. Interactive Costume Switcher
+    const tabs = document.querySelectorAll(".costume-tab");
+    const costumeImg = document.getElementById("costume-img");
+    const costumeTitle = document.getElementById("costume-title");
+    const costumeDesc = document.getElementById("costume-desc");
+    if (tabs.length && costumeImg && costumeTitle && costumeDesc) {
+      tabs.forEach(tab => {
+        tab.addEventListener("click", () => {
+          tabs.forEach(t => t.classList.remove("is-active"));
+          tab.classList.add("is-active");
+          costumeImg.classList.add("is-switching");
+          setTimeout(() => {
+            costumeImg.src = tab.dataset.img;
+            costumeImg.alt = tab.dataset.title;
+            costumeTitle.textContent = tab.dataset.title;
+            costumeDesc.textContent = tab.dataset.desc;
+            costumeImg.classList.remove("is-switching");
+          }, 180);
+        });
+      });
+    }
+
+    // 7. Gallery Lightbox
+    const lightbox = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lightbox-img");
+    const lbTitle = document.getElementById("lightbox-title");
+    const lbClose = document.getElementById("lightbox-close");
+    document.querySelectorAll("#gallery-list .gallery-figure").forEach(fig => {
+      const wrap = fig.querySelector(".gallery-thumb-wrap");
+      const img = fig.querySelector("img");
+      const title = fig.querySelector(".gallery-title")?.textContent || "";
+      if (wrap && img && lightbox && lbImg && lbTitle) {
+        wrap.addEventListener("click", () => {
+          lbImg.src = img.src;
+          lbImg.alt = img.alt;
+          lbTitle.textContent = title;
+          lightbox.classList.add("is-open");
+          lightbox.setAttribute("aria-hidden", "false");
+        });
+      }
+    });
+    const closeLb = () => {
+      if (!lightbox) return;
+      lightbox.classList.remove("is-open");
+      lightbox.setAttribute("aria-hidden", "true");
+    };
+    lbClose?.addEventListener("click", closeLb);
+    lightbox?.addEventListener("click", e => {
+      if (e.target === lightbox) closeLb();
+    });
+    window.addEventListener("keydown", e => {
+      if (e.key === "Escape") closeLb();
+    });
+  </script>
 </body>
 </html>
