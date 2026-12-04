@@ -69,7 +69,8 @@
           <p class="page-lead">白海ぶりに関連する公開作品および配布物への入口です。</p>
         </div>
         <div class="works-grid reveal-stagger">
-          <article class="card work-card reveal">
+          <!-- ぶりVSは未公開のため非表示（2026-12-04 トロワ指示）
+<article class="card work-card reveal">
             <div class="work-thumb-wrap">
               <img src="/images/work-burivs.webp" alt="白海ぶりのブラウザゲーム「ぶりvs」の画面イメージ" class="work-thumb" loading="lazy" decoding="async">
               <span class="work-thumb-icon" aria-hidden="true">🎮</span>
@@ -86,7 +87,26 @@
             </div>
             <a href="https://example.com/burivs" target="_blank" rel="noopener noreferrer" class="work-overlay-link" aria-label="ぶりvsを開く（外部サイト）"></a>
           </article>
+          -->
           <article class="card work-card reveal">
+            <div class="work-thumb-wrap">
+              <img src="/images/buri-thumb.webp" alt="AIニケちゃんのポーラン島のイメージ" class="work-thumb" loading="lazy" decoding="async">
+              <span class="work-thumb-icon" aria-hidden="true">🏝️</span>
+            </div>
+            <div class="work-body">
+              <div class="work-meta">
+                <h3 class="work-title">AIニケちゃんのポーラン島</h3>
+                <span class="badge badge-pink">今すぐ遊べる</span>
+              </div>
+              <p class="work-desc">インストール不要。島を開拓して10点を目指す、ブラウザで遊べるカタン風ボードゲームです。個性豊かなCOMキャラクター8人が対戦相手になります。</p>
+              <div class="work-action">
+                <span class="btn btn-primary work-btn">ゲームをプレイする →</span>
+              </div>
+            </div>
+            <a href="https://shiromiburi.github.io/ai-nikechans-poran-island/" target="_blank" rel="noopener noreferrer" class="work-overlay-link" aria-label="AIニケちゃんのポーラン島をプレイする（外部サイトを新しいタブで開く）"></a>
+          </article>
+          <!-- VRMビューワーとBOOTH配布は一時非表示（2026-12-04 トロワ指示）
+<article class="card work-card reveal">
             <div class="work-thumb-wrap">
               <img src="/images/work-vrm.webp" alt="白海ぶりVRMビューワーの表示イメージ" class="work-thumb" loading="lazy" decoding="async">
               <span class="work-thumb-icon" aria-hidden="true">🖥️</span>
@@ -120,6 +140,7 @@
             </div>
             <a href="https://booth.pm/" target="_blank" rel="noopener noreferrer" class="work-overlay-link" aria-label="宇宙服アバター配布ページを開く（外部サイト）"></a>
           </article>
+          -->
         </div>
 
         <div class="welcome-band reveal" style="margin-top:64px;">
@@ -212,30 +233,6 @@
         });
       });
       heroSection.addEventListener("mouseleave", () => { layers.forEach(el => { el.style.transform = ""; }); });
-    }
-    const voices = [
-      { text: "「こんにちは、白海ぶりです。今日は何をしますか？」", img: "/images/chibi-happy.webp" },
-      { text: "「ひゃっ！？ びっくりした……あ、非常食とデータのバックアップは完璧です！」", img: "/images/chibi-panic.webp" },
-      { text: "「じーっ……ゲームの新作、もうチェックしました？」", img: "/images/chibi-peek.webp" },
-      { text: "「おさしみと冷たいアイスティーがあれば、今日も理系パワーで乗り切れます。」", img: "/images/chibi-icon.webp" }
-    ];
-    let voiceIdx = 0;
-    const voiceBtn = document.getElementById("voice-btn");
-    const voiceText = document.getElementById("voice-text");
-    const voiceImg = document.getElementById("voice-chibi-img");
-    if (voiceBtn && voiceText && voiceImg) {
-      voiceBtn.addEventListener("click", () => {
-        voiceIdx = (voiceIdx + 1) % voices.length;
-        const item = voices[voiceIdx];
-        voiceText.style.opacity = "0";
-        voiceImg.classList.add("is-pop");
-        setTimeout(() => {
-          voiceText.textContent = item.text;
-          voiceImg.src = item.img;
-          voiceText.style.opacity = "1";
-          voiceImg.classList.remove("is-pop");
-        }, 160);
-      });
     }
     const tabs = document.querySelectorAll(".costume-tab");
     const costumeImg = document.getElementById("costume-img");

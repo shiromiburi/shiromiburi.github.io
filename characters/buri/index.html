@@ -79,8 +79,7 @@
             <span class="spec-chip">イメージカラー <b>ラベンダー＋ピンク</b></span>
           </div>
           <p style="color:var(--ink-soft);">
-            猫耳と、灰色のふさふさした尻尾（先だけ黄色）がトレードマーク。
-            びびりだけど理系で、怖いからこそ備えを欠かさない「備蓄タイプ」のクリエイターです。
+            猫耳と、ラベンダーのふさふさした尻尾（先だけ黄色）がトレードマーク。
           </p>
         </div>
       </div>
@@ -99,13 +98,11 @@
             <tbody>
               <tr><th scope="row">名前</th><td><ruby>白海<rt>しろみ</rt></ruby>ぶり（しろみ ぶり／白身魚のブリが由来）</td></tr>
               <tr><th scope="row">身長</th><td>155cm</td></tr>
-              <tr><th scope="row">スリーサイズ</th><td>B82 / W56 / H85（公式設定資料より）</td></tr>
+
               <tr><th scope="row">瞳</th><td>深い黄色（#F2A900）</td></tr>
               <tr><th scope="row">髪</th><td>シルバー（ラベンダー寄り）、ロング</td></tr>
-              <tr><th scope="row">特徴</th><td>猫耳、灰色のふさふさした尻尾（先だけ黄色。名前の由来＝イエローテイル）</td></tr>
+              <tr><th scope="row">特徴</th><td>猫耳、ラベンダーのふさふさした尻尾（先だけ黄色。名前の由来＝イエローテイル）</td></tr>
               <tr><th scope="row">標準衣装</th><td>オーバーサイズのピンクフーディ（フードは被らない）、黒ショートパンツ、黒ニーハイ、ピンクのクロッグ</td></tr>
-              <tr><th scope="row">好きなもの</th><td>ゲーム、おさしみ、アイスティー</td></tr>
-              <tr><th scope="row">性格</th><td>びびりだが理系で備えを欠かさない（怖いからこそ備蓄するタイプ）。陰謀論タイプではない</td></tr>
               <tr><th scope="row">イメージカラー</th><td>ラベンダー＋ピンク</td></tr>
             </tbody>
           </table>
@@ -345,30 +342,6 @@
         });
       });
       heroSection.addEventListener("mouseleave", () => { layers.forEach(el => { el.style.transform = ""; }); });
-    }
-    const voices = [
-      { text: "「こんにちは、白海ぶりです。今日は何をしますか？」", img: "/images/chibi-happy.webp" },
-      { text: "「ひゃっ！？ びっくりした……あ、非常食とデータのバックアップは完璧です！」", img: "/images/chibi-panic.webp" },
-      { text: "「じーっ……ゲームの新作、もうチェックしました？」", img: "/images/chibi-peek.webp" },
-      { text: "「おさしみと冷たいアイスティーがあれば、今日も理系パワーで乗り切れます。」", img: "/images/chibi-icon.webp" }
-    ];
-    let voiceIdx = 0;
-    const voiceBtn = document.getElementById("voice-btn");
-    const voiceText = document.getElementById("voice-text");
-    const voiceImg = document.getElementById("voice-chibi-img");
-    if (voiceBtn && voiceText && voiceImg) {
-      voiceBtn.addEventListener("click", () => {
-        voiceIdx = (voiceIdx + 1) % voices.length;
-        const item = voices[voiceIdx];
-        voiceText.style.opacity = "0";
-        voiceImg.classList.add("is-pop");
-        setTimeout(() => {
-          voiceText.textContent = item.text;
-          voiceImg.src = item.img;
-          voiceText.style.opacity = "1";
-          voiceImg.classList.remove("is-pop");
-        }, 160);
-      });
     }
     const tabs = document.querySelectorAll(".costume-tab");
     const costumeImg = document.getElementById("costume-img");

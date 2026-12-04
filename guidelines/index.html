@@ -184,30 +184,6 @@
       });
       heroSection.addEventListener("mouseleave", () => { layers.forEach(el => { el.style.transform = ""; }); });
     }
-    const voices = [
-      { text: "「こんにちは、白海ぶりです。今日は何をしますか？」", img: "/images/chibi-happy.webp" },
-      { text: "「ひゃっ！？ びっくりした……あ、非常食とデータのバックアップは完璧です！」", img: "/images/chibi-panic.webp" },
-      { text: "「じーっ……ゲームの新作、もうチェックしました？」", img: "/images/chibi-peek.webp" },
-      { text: "「おさしみと冷たいアイスティーがあれば、今日も理系パワーで乗り切れます。」", img: "/images/chibi-icon.webp" }
-    ];
-    let voiceIdx = 0;
-    const voiceBtn = document.getElementById("voice-btn");
-    const voiceText = document.getElementById("voice-text");
-    const voiceImg = document.getElementById("voice-chibi-img");
-    if (voiceBtn && voiceText && voiceImg) {
-      voiceBtn.addEventListener("click", () => {
-        voiceIdx = (voiceIdx + 1) % voices.length;
-        const item = voices[voiceIdx];
-        voiceText.style.opacity = "0";
-        voiceImg.classList.add("is-pop");
-        setTimeout(() => {
-          voiceText.textContent = item.text;
-          voiceImg.src = item.img;
-          voiceText.style.opacity = "1";
-          voiceImg.classList.remove("is-pop");
-        }, 160);
-      });
-    }
     const tabs = document.querySelectorAll(".costume-tab");
     const costumeImg = document.getElementById("costume-img");
     const costumeTitle = document.getElementById("costume-title");
